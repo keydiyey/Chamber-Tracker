@@ -1,0 +1,152 @@
+{
+  "samples": {
+    "EPL006-P323-AY0213": {
+      "status": "unloaded",
+      "chamber": null,
+      "position": null,
+      "loaded_at": null,
+      "cycles": 0,
+      "loadout_date": "2026-05-17",
+      "loadouts": [
+        {
+          "action": "load",
+          "chamber": "ENV-01",
+          "position": 4,
+          "timestamp": "2026-05-17 21:22:52"
+        },
+        {
+          "action": "readout",
+          "chamber": "ENV-01",
+          "cycle": 1,
+          "timestamp": "2026-05-17 21:23:11"
+        }
+      ],
+      "current_chamber": "ENV-01",
+      "current_position": 4,
+      "loaded": true,
+      "cycle_count": 1
+    },
+    "EPL006-P423-AY0123": {
+      "description": "",
+      "test_type": "Thermal Cycling",
+      "cycle_count": 0,
+      "loaded": false,
+      "current_chamber": null,
+      "current_position": null,
+      "created": "2026-05-17 21:22:19",
+      "loadouts": []
+    }
+  },
+  "chambers": {
+    "Chamber A": {},
+    "Chamber B": {},
+    "Chamber C": {},
+    "ENV-01": {
+      "type": "Environmental",
+      "capacity": 20,
+      "test_type": null,
+      "interval_hours": null,
+      "slots": {
+        "4": "EPL006-P323-AY0213"
+      },
+      "next_readout": "2026-05-20 21:23"
+    },
+    "ENV-02": {
+      "type": "Environmental",
+      "capacity": 20,
+      "test_type": null,
+      "interval_hours": null,
+      "slots": {},
+      "next_readout": null
+    },
+    "ENV-03": {
+      "type": "Environmental",
+      "capacity": 20,
+      "test_type": null,
+      "interval_hours": null,
+      "slots": {},
+      "next_readout": null
+    },
+    "ENV-04": {
+      "type": "Environmental",
+      "capacity": 20,
+      "test_type": null,
+      "interval_hours": null,
+      "slots": {},
+      "next_readout": null
+    },
+    "ENV-05": {
+      "type": "Environmental",
+      "capacity": 20,
+      "test_type": null,
+      "interval_hours": null,
+      "slots": {},
+      "next_readout": null
+    },
+    "ENV-06": {
+      "type": "Environmental",
+      "capacity": 20,
+      "test_type": null,
+      "interval_hours": null,
+      "slots": {},
+      "next_readout": null
+    },
+    "ENV-07": {
+      "type": "Environmental",
+      "capacity": 20,
+      "test_type": null,
+      "interval_hours": null,
+      "slots": {},
+      "next_readout": null
+    },
+    "ENV-08": {
+      "type": "Environmental",
+      "capacity": 14,
+      "test_type": null,
+      "interval_hours": null,
+      "slots": {},
+      "next_readout": null
+    },
+    "OVN-01": {
+      "type": "Oven",
+      "capacity": null,
+      "test_type": null,
+      "interval_hours": null,
+      "slots": {},
+      "next_readout": null
+    },
+    "OVN-02": {
+      "type": "Oven",
+      "capacity": null,
+      "test_type": null,
+      "interval_hours": null,
+      "slots": {},
+      "next_readout": null
+    },
+    "OVN-03": {
+      "type": "Oven",
+      "capacity": null,
+      "test_type": null,
+      "interval_hours": null,
+      "slots": {},
+      "next_readout": null
+    },
+    "TSK-01": {
+      "type": "Thermal Shock",
+      "capacity": 20,
+      "test_type": null,
+      "interval_hours": null,
+      "slots": {},
+      "next_readout": null
+    }
+  },
+  "settings": {
+    "intervals": {
+      "Thermal Cycling": 300,
+      "Humidity Freeze": 20,
+      "Damp Heat": 250,
+      "Oven": 72,
+      "Thermal Shock": 100
+    }
+  }
+}

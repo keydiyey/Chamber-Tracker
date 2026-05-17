@@ -1,0 +1,17 @@
+{
+  "samples": {
+    "EPL006-P323-AY0213": {
+      "status": "unloaded",
+      "chamber": null,
+      "position": null,
+      "loaded_at": null,
+      "cycles": 0,
+      "loadout_date": "2026-05-17"
+    }
+  },
+  "chambers": {
+    "Chamber A": {},
+    "Chamber B": {},
+    "Chamber C": {}
+  }
+}
